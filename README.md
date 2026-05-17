@@ -49,7 +49,7 @@ Built for NGOs, community organizations, and training centers that need a simple
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/your-org/OpenSkills-Hub.git
+   git clone https://github.com/johsaviour56-ship-it/OpenSkills-Hub.git
    cd OpenSkills-Hub
    ```
 
